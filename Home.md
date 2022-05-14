@@ -2,3 +2,4 @@ Welcome to the easy_wallet wiki!
 
 1. https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki
 1. https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki
+1. https://pub.dev/packages/bip32
